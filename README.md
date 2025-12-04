@@ -57,7 +57,20 @@ Edit `avatar-viewer-nextjs/public/config.json`:
    - Client user (e.g., "54321")
 5. Copy tokens to config.json
 
-### 3. Python Setup (Avatar Generator)
+### 3. Next.js Setup (Avatar Viewer)
+
+```bash
+# Navigate to viewer directory
+cd avatar-viewer-nextjs
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
+
+### 4. Python Setup (Avatar Generator)
 
 ```bash
 # Install dependencies
@@ -71,25 +84,12 @@ pip install -r requirements.txt
 python test_avatar_live.py
 ```
 
-### 4. Next.js Setup (Avatar Viewer)
-
-```bash
-# Navigate to viewer directory
-cd avatar-viewer-nextjs
-
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-```
-
 ## Usage
 
-1. **Start the avatar**: Run `python test_avatar_live.py`
-2. **Open the viewer**: Go to `http://localhost:3000`
-3. **Join the room**: Click "Start Viewing Avatar" button
-4. **View avatar**: The avatar video will appear after joining
+1. **Open the viewer**: Go to `http://localhost:3000`
+2. **Join the room**: Click "Start Viewing Avatar" button
+3. **Start the avatar**: Run `python test_avatar_live.py`
+4. **View avatar**: The avatar video will appear along with video and audio
 
 ## File Structure
 
