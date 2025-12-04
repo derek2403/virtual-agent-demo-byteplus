@@ -20,9 +20,9 @@ Edit `avatar-viewer-nextjs/public/config.json`:
   "rtc_app_id": "YOUR_RTC_APP_ID",
   "rtc_room_id": "58789785",
   "avatar_config":{
-    "avatar_app_id": "nwkh7x41h1hc3686",
-    "avatar_token": "iUzC85kf-TFE7YbXGTG2hqJa_JGtvV0y",
-    "avatar_role": "ALPHVTechavatar",
+    "avatar_app_id": "YOUR_AVATAR_APP_ID",
+    "avatar_token": "YOUR_AVATAR_TOKEN",
+    "avatar_role": "YOUR_AVATAR_ROLE",
     "avatar_type": "3min",
     "avatar_input_mode": "audio",
     "rtc":{
@@ -42,12 +42,23 @@ Edit `avatar-viewer-nextjs/public/config.json`:
 **Required Configuration:**
 - `rtc_app_id`: Get from [BytePlus RTC Console](https://console.byteplus.com/rtc)
 - `rtc_room_id`: Any unique room ID (e.g., random number)
+- `avatar_config.avatar_app_id`: Get from ByteDance Avatar service
+- `avatar_config.avatar_token`: Get from ByteDance Avatar service
+- `avatar_config.avatar_role`: Avatar character name from ByteDance Avatar service
 - `avatar_config.rtc.user_id`: Avatar user ID (e.g., "12345")
 - `avatar_config.rtc.user_token`: Generate token for avatar user from BytePlus console
 - `client_config.rtc.user_id`: Client user ID (e.g., "54321") 
 - `client_config.rtc.user_token`: Generate token for client user from BytePlus console
 
-### 2. Generate RTC Tokens
+### 2. Get Avatar Service Credentials
+
+1. Get ByteDance Avatar service access
+2. Obtain your avatar credentials:
+   - `avatar_app_id`: Your avatar application ID
+   - `avatar_token`: Your avatar service token
+   - `avatar_role`: Your avatar character name
+
+### 3. Generate RTC Tokens
 
 1. Go to [BytePlus RTC Console](https://console.byteplus.com/rtc)
 2. Select your app
@@ -57,7 +68,7 @@ Edit `avatar-viewer-nextjs/public/config.json`:
    - Client user (e.g., "54321")
 5. Copy tokens to config.json
 
-### 3. Next.js Setup (Avatar Viewer)
+### 4. Next.js Setup (Avatar Viewer)
 
 ```bash
 # Navigate to viewer directory
@@ -70,7 +81,7 @@ npm install
 npm run dev
 ```
 
-### 4. Python Setup (Avatar Generator)
+### 5. Python Setup (Avatar Generator)
 
 ```bash
 # Install dependencies

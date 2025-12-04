@@ -2,9 +2,9 @@
   "rtc_app_id": "[TO ADD] YOUR_RTC_APP_ID",
   "rtc_room_id": "[TO ADD] YOUR_RTC_ROOM_ID - RANDOM INTEGER ID",
   "avatar_config":{
-    "avatar_app_id": "nwkh7x41h1hc3686",
-    "avatar_token": "iUzC85kf-TFE7YbXGTG2hqJa_JGtvV0y",
-    "avatar_role": "ALPHVTechavatar",
+    "avatar_app_id": "[TO ADD] YOUR_AVATAR_APP_ID",
+    "avatar_token": "[TO ADD] YOUR_AVATAR_TOKEN",
+    "avatar_role": "[TO ADD] YOUR_AVATAR_ROLE",
     "avatar_type": "3min",
     "avatar_input_mode": "audio",
     "rtc":{
