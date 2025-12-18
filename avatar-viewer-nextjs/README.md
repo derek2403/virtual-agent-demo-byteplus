@@ -16,8 +16,9 @@ A Next.js web application to watch virtual avatar streams using BytePlus RTC.
      - Room ID: `58789785`
      - User ID: `viewer_001`
 
-3. **Update token:**
-   - Replace `REPLACE_WITH_VIEWER_TOKEN` in `components/AvatarViewer.tsx`
+3. **Update Configuration:**
+   - Open `public/config.json`
+   - Update `rtc_app_id`, `rtc_room_id` and tokens with your credentials.
 
 4. **Run the app:**
    ```bash
@@ -31,10 +32,10 @@ A Next.js web application to watch virtual avatar streams using BytePlus RTC.
 
 ## Configuration
 
-The viewer connects to the same RTC room as your avatar:
-- **App ID:** `693155ef6b90830171f4f963`
-- **Room ID:** `58789785`
-- **Viewer ID:** `viewer_001`
+The viewer connects to the same RTC room as your avatar. Current configuration (in `public/config.json`):
+- **App ID:** `69425432cfa2a9016c3c5eb2`
+- **Room ID:** `100`
+- **Viewer ID:** `100`
 
 ## Troubleshooting
 

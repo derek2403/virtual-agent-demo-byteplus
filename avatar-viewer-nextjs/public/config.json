@@ -1,21 +1,21 @@
 {
-  "rtc_app_id": "[TO ADD] YOUR_RTC_APP_ID",
-  "rtc_room_id": "[TO ADD] YOUR_RTC_ROOM_ID - RANDOM INTEGER ID",
-  "avatar_config":{
-    "avatar_app_id": "[TO ADD] YOUR_AVATAR_APP_ID",
-    "avatar_token": "[TO ADD] YOUR_AVATAR_TOKEN",
-    "avatar_role": "[TO ADD] YOUR_AVATAR_ROLE",
+  "rtc_app_id": "69425432cfa2a9016c3c5eb2",
+  "rtc_room_id": "100",
+  "avatar_config": {
+    "avatar_app_id": "nwkh7x41h1hc3686",
+    "avatar_token": "iUzC85kf-TFE7YbXGTG2hqJa_JGtvV0y",
+    "avatar_role": "ALPHVTechavatar",
     "avatar_type": "3min",
     "avatar_input_mode": "audio",
-    "rtc":{
-      "user_id": "[TO ADD] YOUR_AVATAR_USER_ID - RANDOM INTEGER ID",
-      "user_token": "[TO ADD] YOUR_AVATAR_USER_TOKEN - GENERATE USER TOKEN FROM BYTEPLUS CONSOLE"
+    "rtc": {
+      "user_id": "user1",
+      "user_token": "00169425432cfa2a9016c3c5eb2PgA4Wu4A6LZDaWjxTGkDADEwMAUAdXNlcjEGAAAAaPFMaQEAaPFMaQIAaPFMaQMAaPFMaQQAaPFMaQUAaPFMaSAAum2434Uh9souIrK/gO6FDL7tZ7hZj+7VgWMIs7WM1jw="
     }
   },
-  "client_config":{
-    "rtc":{
-      "user_id":"[TO ADD] YOUR_CLIENT_USER_ID - RANDOM INTEGER ID",
-      "user_token":"[TO ADD] YOUR_CLIENT_USER_TOKEN - GENERATE USER TOKEN FROM BYTEPLUS CONSOLE"
+  "client_config": {
+    "rtc": {
+      "user_id": "100",
+      "user_token": "00169425432cfa2a9016c3c5eb2PABSyPAAU7ZDadPwTGkDADEwMAMAMTAwBgAAANPwTGkBANPwTGkCANPwTGkDANPwTGkEANPwTGkFANPwTGkgACK24mdIKCJEm90htNwThLf8ZFAHFP0IH9K3NEpH53kC"
     }
   }
 }
